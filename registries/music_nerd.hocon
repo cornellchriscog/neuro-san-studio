@@ -11,7 +11,8 @@
 # END COPYRIGHT
 {
     "llm_config": {
-        "model_name": "gpt-4o",
+        "class": "azure-openai",
+        "deployment_name": "nonprod-gpt4omni"
     },
     "tools": [
         # This first agent definition is regarded as the "Front Man", which
